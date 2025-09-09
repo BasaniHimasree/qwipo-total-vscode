@@ -1,0 +1,58 @@
+### GET
+http://localhost:5000/api/customers 
+
+### GET 
+http://localhost:5000/api/customers/1 
+
+### POST 
+http://localhost:5000/api/customers 
+Content-Type:application/json
+
+{
+  "first_name": "Maha",
+  "last_name": "Lakshmi",
+  "phone_number": "1112223334"
+}
+
+###  PUT
+http://localhost:5000/api/customers/5 
+Content-Type:application/json 
+
+{
+ "first_name":"Maha",
+ "last_name":"Lakshmi",
+ "phone_number":"1122334455"
+}
+
+### DELETE 
+http://localhost:5000/api/customers/10
+    
+    
+
+### GET 
+http://localhost:5000/api/customers/1/addresses 
+
+### POST
+http://localhost:5000/api/customers/10/addresses 
+Content-Type:application/json 
+
+{
+    "street": "123 Greenfield Drive",
+    "city": "Springfield",
+    "state": "Illinois",
+    "zip_code": "62704"
+}
+
+### PUT 
+http://localhost:5000/api/addresses/3
+Content-Type:application/json
+
+{
+    "street": "789 Maple Avenue",
+    "city": "Riverside",
+    "state": "California",
+    "zip_code": "92501"
+}
+
+### DELETE
+http://localhost:5000/api/addresses/5
